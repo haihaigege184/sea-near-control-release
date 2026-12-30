@@ -1,14 +1,14 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
+  "versionCode": 8,
+  "versionName": "1.1.0",
   "encryption": "aes-cbc-v1",
-  "sha256": "c8d2b995e21671982792d7cdd052df2c491c4b3fd991081cc9d36ca060a9e3e2",
-  "size": 476023,
+  "sha256": "108de69103acc105d1d5b9873af12b825ccf911bdee13d99a58429c1d2d924c4",
+  "size": 514344,
   "publishedAt": "2026-12-30",
-  "notes": "1. 修复连接手机后进入滴滴等应用的钱包、订单等二级页面无法触控的问题。\n2. 优化输入框识别：仅在点击输入框（含弹窗内输入框）时弹出手机输入上屏框。",
-  "apkUrl": "https://raw.githubusercontent.com/haihaigege184/sea-near-control-release/main/sea-near-control-v1.0.6.apk.enc",
+  "notes": "1. 新增底部「渗透」功能：自动扫描局域网/已连接 ADB 设备的开放端口（常见端口快速扫描 + 全端口深度扫描），只读识别 ADB、SSH、Web、RTSP、SeaIME、打印、Docker 等服务指纹与风险。\n2. 自动把识别结果转成可执行操作：ADB 连接并进入遥控、SSH 终端、浏览器打开 Web、SeaIME 手机输入上屏、复制 RTSP 地址等；已连接设备可直接读取本机监听端口。\n3. 设备页顶部、已保存设备与发现设备卡片均新增「渗透」快捷入口。",
+  "apkUrl": "https://raw.githubusercontent.com/haihaigege184/sea-near-control-release/main/sea-near-control-v1.1.0.apk.enc",
   "mirrors": [
-    "https://github.com/haihaigege184/sea-near-control-release/releases/download/v1.0.6/sea-near-control-v1.0.6.apk.enc",
-    "https://raw.githubusercontent.com/haihaigege184/sea-near-control-release/v1.0.6/sea-near-control-v1.0.6.apk.enc"
+    "https://github.com/haihaigege184/sea-near-control-release/releases/download/v1.1.0/sea-near-control-v1.1.0.apk.enc",
+    "https://raw.githubusercontent.com/haihaigege184/sea-near-control-release/v1.1.0/sea-near-control-v1.1.0.apk.enc"
   ]
 }
